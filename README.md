@@ -161,3 +161,7 @@ The Aspose.Cells Cloud SDK is available in multiple popular programming language
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-ruby) [![Ruby](https://img.shields.io/badge/Gem-aspose__cells__cloud-red?logo=ruby&style=for-the-badge)](https://rubygems.org/gems/aspose_cells_cloud)
 
 ## [Release history version](CHANGELOG.md)
+
+Version 26.11 of the PowerShell SDK brings comprehensive updates across the integration test suite, ensuring broader coverage and reliability for core spreadsheet operations. All integration tests—including those for cells management, charts, conditional formatting, data processing, and workbook transformations—have been refreshed to align with the latest API enhancements and behavioral refinements. This update also includes improvements to request handling in the Src/Requests module, with key report generation and page export functions now more robust and consistent.
+
+Documentation has been thoroughly revised to reflect these changes, with the API reference guide and module manifest updated for clarity and accuracy. The CHANGELOG.md file has been extended to detail all modifications, making it easier to track enhancements and troubleshoot potential compatibility concerns. Users can expect smoother interactions with spreadsheet features, from text processing and data extraction to advanced formatting and report automation, all validated through an expanded and refined set of integration tests.

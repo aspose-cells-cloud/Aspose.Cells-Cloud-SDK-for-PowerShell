@@ -1,6 +1,6 @@
 @{
     RootModule           = 'AsposeCellsCloud.psm1'
-    ModuleVersion        = '26.10.5'
+    ModuleVersion        = '26.11.0'
     GUID                 = 'd2e2b5e8-5f6a-4a1b-9c3d-7e8f9a0b1c2d'
     Author               = 'Aspose'
     CompanyName          = 'Aspose'

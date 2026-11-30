@@ -3,17 +3,20 @@ class PostSetCellHtmlStringRequest : RequestOption {
     [string]$Name
     [string]$SheetName
     [string]$CellName
+    [string]$HtmlContent
 
     [string]$Folder
     [string]$StorageName
 
-    PostSetCellHtmlStringRequest([string]$name, [string]$sheetName, [string]$cellName) {
+    PostSetCellHtmlStringRequest([string]$name, [string]$sheetName, [string]$cellName, [string]$HtmlContent) {
         if ([string]::IsNullOrEmpty($name)) { throw [System.ArgumentException]::new('name is required') }
         if ([string]::IsNullOrEmpty($sheetName)) { throw [System.ArgumentException]::new('sheetName is required') }
         if ([string]::IsNullOrEmpty($cellName)) { throw [System.ArgumentException]::new('cellName is required') }
+        if ([string]::IsNullOrEmpty($HtmlContent)) { throw [System.ArgumentException]::new('HtmlContent is required') }
         $this.Name = $name
         $this.SheetName = $sheetName
         $this.CellName = $cellName
+        $this.HtmlContent = $HtmlContent
     }
 
     [string] GetMethod() { return 'POST' }
@@ -31,7 +34,7 @@ class PostSetCellHtmlStringRequest : RequestOption {
         return $q
     }
     [object] GetJsonBody() {
-        return $null
+        return $this.HtmlContent
     }
     [hashtable] GetMultipartForm() {
         return @{}

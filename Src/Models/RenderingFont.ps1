@@ -1,4 +1,4 @@
-# RenderingFont
+# RenderingFont — Font for rendering.
 class RenderingFont {
     [string]$Name
     [Nullable[double]]$Size

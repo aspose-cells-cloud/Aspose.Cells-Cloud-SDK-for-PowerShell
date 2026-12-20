@@ -1,4 +1,4 @@
-# PdfSaveOptions
+# PdfSaveOptions — Represents options of saving pdf file.
 class PdfSaveOptions : SaveOptions {
     [Nullable[bool]]$DisplayDocTitle
     [Nullable[bool]]$ExportDocumentStructure

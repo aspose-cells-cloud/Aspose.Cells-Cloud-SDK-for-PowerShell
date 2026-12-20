@@ -1,4 +1,4 @@
-# SqlScriptSaveOptions
+# SqlScriptSaveOptions — Represents the options of saving .sql file.
 class SqlScriptSaveOptions : SaveOptions {
     [Nullable[bool]]$CheckIfTableExists
     [string]$ColumnTypeMap

@@ -1,4 +1,4 @@
-# DocxSaveOptions
+# DocxSaveOptions — Represents options of saving .docx file.
 class DocxSaveOptions : PaginatedSaveOptions {
     [string]$SaveFormat
     [string]$CachedFileFolder

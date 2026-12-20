@@ -1,4 +1,4 @@
-# CopyFolderRequest
+# CopyFolderRequest — Copy folder
 class CopyFolderRequest : RequestOption {
     [string]$SrcPath
     [string]$DestPath

@@ -1,4 +1,4 @@
-# PptxSaveOptions
+# PptxSaveOptions — Represents the options of saving pptx file.
 class PptxSaveOptions : PaginatedSaveOptions {
     [Nullable[bool]]$IgnoreHiddenRows
     [string]$AdjustFontSizeForRowType

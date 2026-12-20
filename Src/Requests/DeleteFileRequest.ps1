@@ -1,4 +1,4 @@
-# DeleteFileRequest
+# DeleteFileRequest — Delete file
 class DeleteFileRequest : RequestOption {
     [string]$Path
 

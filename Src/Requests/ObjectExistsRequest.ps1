@@ -1,4 +1,4 @@
-# ObjectExistsRequest
+# ObjectExistsRequest — Check if file or folder exists
 class ObjectExistsRequest : RequestOption {
     [string]$Path
 

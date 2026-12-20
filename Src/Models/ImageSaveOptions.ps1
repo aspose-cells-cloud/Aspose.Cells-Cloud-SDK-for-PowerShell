@@ -1,4 +1,4 @@
-# ImageSaveOptions
+# ImageSaveOptions — Represents options of saving image file.
 class ImageSaveOptions : SaveOptions {
     [string]$ChartImageType
     [string]$EmbededImageNameInSvg

@@ -23,7 +23,7 @@ Describe 'BatchController' {
         $class1.Format = 'pdf'
         $class1.OutFolder = 'OutResult'
         $class2 = [MatchConditionRequest]::new()
-        $class2.RegexPattern = '(^Book)(.+)(xlsx$)'
+        $class2.RegexPattern = '^Book1[.]xlsx$'
         $class1.MatchCondition = $class2
         $request = [PostBatchConvertRequest]::new($class1)
 
@@ -43,7 +43,7 @@ Describe 'BatchController' {
         $class1.Password = '123456'
         $class1.OutFolder = 'OutResult'
         $class2 = [MatchConditionRequest]::new()
-        $class2.RegexPattern = '(^Book)(.+)(xlsx$)'
+        $class2.RegexPattern = '^Book1[.]xlsx$'
         $class1.MatchCondition = $class2
         $request = [PostBatchProtectRequest]::new($class1)
 
@@ -62,7 +62,7 @@ Describe 'BatchController' {
         $class1.Password = '123456'
         $class1.OutFolder = 'OutResult'
         $class2 = [MatchConditionRequest]::new()
-        $class2.RegexPattern = '(^Book)(.+)(xlsx$)'
+        $class2.RegexPattern = '^Book1[.]xlsx$'
         $class1.MatchCondition = $class2
         $request = [PostBatchLockRequest]::new($class1)
 
@@ -81,7 +81,7 @@ Describe 'BatchController' {
         $class1.Password = '123456'
         $class1.OutFolder = 'OutResult'
         $class2 = [MatchConditionRequest]::new()
-        $class2.RegexPattern = '(^Book)(.+)(xlsx$)'
+        $class2.RegexPattern = '^Book1[.]xlsx$'
         $class1.MatchCondition = $class2
         $request = [PostBatchUnlockRequest]::new($class1)
 
@@ -100,7 +100,7 @@ Describe 'BatchController' {
         $class1.Format = 'Pdf'
         $class1.OutFolder = 'OutResult'
         $class2 = [MatchConditionRequest]::new()
-        $class2.RegexPattern = '(^Book)(.+)(xlsx$)'
+        $class2.RegexPattern = '^Book1[.]xlsx$'
         $class1.MatchCondition = $class2
         $request = [PostBatchSplitRequest]::new($class1)
 

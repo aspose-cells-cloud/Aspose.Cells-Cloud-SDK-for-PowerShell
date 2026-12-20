@@ -1,4 +1,4 @@
-# MoveFolderRequest
+# MoveFolderRequest — Move folder
 class MoveFolderRequest : RequestOption {
     [string]$SrcPath
     [string]$DestPath

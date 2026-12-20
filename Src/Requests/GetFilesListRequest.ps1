@@ -1,4 +1,4 @@
-# GetFilesListRequest
+# GetFilesListRequest — Get all files and folders within a folder
 class GetFilesListRequest : RequestOption {
 
     [string]$Path

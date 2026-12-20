@@ -1,4 +1,4 @@
-# MHtmlSaveOptions
+# MHtmlSaveOptions — Represents options of saving .mhtml file.
 class MHtmlSaveOptions : SaveOptions {
     [Nullable[bool]]$ExportPageHeaders
     [Nullable[bool]]$ExportPageFooters

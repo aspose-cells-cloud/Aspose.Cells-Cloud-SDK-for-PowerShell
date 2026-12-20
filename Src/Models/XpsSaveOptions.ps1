@@ -1,4 +1,4 @@
-# XpsSaveOptions
+# XpsSaveOptions — Represents the options of saving .xps file.
 class XpsSaveOptions : PaginatedSaveOptions {
     [string]$SaveFormat
     [string]$CachedFileFolder

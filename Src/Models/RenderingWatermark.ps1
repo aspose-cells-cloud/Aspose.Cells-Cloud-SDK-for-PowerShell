@@ -1,4 +1,4 @@
-# RenderingWatermark
+# RenderingWatermark — Watermark for rendering.
 class RenderingWatermark {
     [Nullable[double]]$Rotation
     [Nullable[int32]]$ScaleToPagePercent

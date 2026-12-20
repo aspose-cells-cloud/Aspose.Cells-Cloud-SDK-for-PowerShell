@@ -1,4 +1,4 @@
-# XmlSaveOptions
+# XmlSaveOptions — Represents the options of saving an XML file.
 class XmlSaveOptions : SaveOptions {
     [int32[]]$SheetIndexes
     [CellArea]$ExportArea

@@ -1,4 +1,4 @@
-# CopyFileRequest
+# CopyFileRequest — Copy file
 class CopyFileRequest : RequestOption {
     [string]$SrcPath
     [string]$DestPath

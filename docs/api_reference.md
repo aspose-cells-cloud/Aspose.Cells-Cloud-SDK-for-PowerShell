@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Aspose.Cells Cloud SDK for PowerShell exposes **473 API operations across 41 controllers** through
+The Aspose.Cells Cloud SDK for PowerShell exposes **475 API operations across 42 controllers** through
 a single `AsposeCellsCloudClient` class.
 
 ## Client
@@ -716,6 +716,13 @@ Operations are grouped by controller. Each operation maps to a request class und
 |-----------|--------|------|
 | `CheckWorkbookFormulaErrors` | POST | /cells/checkformulaerrors |
 | `CheckWrokbookExternalReference` | POST | /cells/checkexternalreference |
+
+### SpecificationController (2 operations)
+
+| Operation | Method | Path |
+|-----------|--------|------|
+| `CodegenSpec` | GET | /cells/codegen/spec |
+| `Spec` | GET | /cells/swagger/spec |
 
 ### AnalyseController (1 operations)
 

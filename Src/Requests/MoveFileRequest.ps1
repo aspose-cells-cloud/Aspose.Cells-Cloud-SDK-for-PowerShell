@@ -1,4 +1,4 @@
-# MoveFileRequest
+# MoveFileRequest — Move file
 class MoveFileRequest : RequestOption {
     [string]$SrcPath
     [string]$DestPath

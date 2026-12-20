@@ -1,4 +1,4 @@
-# OoxmlSaveOptions
+# OoxmlSaveOptions — Represents options of saving ooxml file.
 class OoxmlSaveOptions : SaveOptions {
     [Nullable[bool]]$ExportCellName
     [Nullable[bool]]$UpdateZoom

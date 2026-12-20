@@ -1,4 +1,4 @@
-# SvgSaveOptions
+# SvgSaveOptions — Represents the options of saving .svg file.
 class SvgSaveOptions : SaveOptions {
     [Nullable[int32]]$SheetIndex
     [string]$ChartImageType

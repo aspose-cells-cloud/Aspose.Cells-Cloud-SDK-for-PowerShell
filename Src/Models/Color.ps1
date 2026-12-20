@@ -1,4 +1,4 @@
-# Color
+# Color — Color.
 class Color {
     [byte[]]$A
     [byte[]]$R

@@ -1,4 +1,4 @@
-# SearchBrokenLinksInRemoteWorksheet_LegacyPutRequest — Deprecated PUT route for String). This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version.
+# SearchBrokenLinksInRemoteWorksheet_LegacyPutRequest — Deprecated PUT route for SearchBrokenLinksInRemoteWorksheet. This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version.
 class SearchBrokenLinksInRemoteWorksheet_LegacyPutRequest : RequestOption {
     [string]$Name
     [string]$Worksheet

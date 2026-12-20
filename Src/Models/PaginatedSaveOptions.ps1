@@ -1,4 +1,4 @@
-# PaginatedSaveOptions
+# PaginatedSaveOptions — Represents the options for pagination.
 class PaginatedSaveOptions : SaveOptions {
     [string]$DefaultFont
     [Nullable[bool]]$CheckWorkbookDefaultFont

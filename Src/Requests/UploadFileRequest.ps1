@@ -1,4 +1,4 @@
-# UploadFileRequest
+# UploadFileRequest — Upload file
 class UploadFileRequest : RequestOption {
     [string]$UploadFiles
     [string]$Path

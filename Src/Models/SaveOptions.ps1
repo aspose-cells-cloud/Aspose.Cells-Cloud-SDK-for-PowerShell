@@ -1,4 +1,4 @@
-# SaveOptions
+# SaveOptions — Represents all save options
 class SaveOptions {
     [string]$SaveFormat
     [string]$CachedFileFolder

@@ -1,4 +1,4 @@
-# AggregateCellsByColor_DeprecatedRequest — Deprecated: Use String) instead. This endpoint exists only for backward compatibility with clients that used the misspelled route calculate/aggergate/color. It will be removed in a future major version.
+# AggregateCellsByColor_DeprecatedRequest — Deprecated: Use AggregateCellsByColor instead. This endpoint exists only for backward compatibility with clients that used the misspelled route calculate/aggergate/color. It will be removed in a future major version.
 class AggregateCellsByColor_DeprecatedRequest : RequestOption {
     [string]$Spreadsheet
 

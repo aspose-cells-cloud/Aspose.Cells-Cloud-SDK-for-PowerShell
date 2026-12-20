@@ -1,4 +1,4 @@
-# DeleteFolderRequest
+# DeleteFolderRequest — Delete folder
 class DeleteFolderRequest : RequestOption {
     [string]$Path
 

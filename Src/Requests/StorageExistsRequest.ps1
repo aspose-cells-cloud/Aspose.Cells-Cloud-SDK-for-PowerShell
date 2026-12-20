@@ -1,4 +1,4 @@
-# StorageExistsRequest
+# StorageExistsRequest — Check if storage exists
 class StorageExistsRequest : RequestOption {
     [string]$StorageName
 

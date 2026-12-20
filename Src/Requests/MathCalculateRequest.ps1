@@ -1,4 +1,4 @@
-# MathCalculateRequest
+# MathCalculateRequest — The Math Calculate API enables you to perform a variety of mathematical operations on a selected range of cells. You can add or subtract a specific number from all selected cells, as well as multiply or divide individual cells and entire columns. This API simplifies complex calculations and enhances data manipulation capabilities.
 class MathCalculateRequest : RequestOption {
     [string]$Spreadsheet
     [string]$Operation

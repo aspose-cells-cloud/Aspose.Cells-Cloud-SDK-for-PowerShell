@@ -1,4 +1,4 @@
-# GetDiscUsageRequest
+# GetDiscUsageRequest — Get disc usage
 class GetDiscUsageRequest : RequestOption {
 
     [string]$StorageName

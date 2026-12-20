@@ -1,4 +1,4 @@
-# SearchContentInRemoteSpreadsheet_LegacyPutRequest — Deprecated PUT route for String). This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version.
+# SearchContentInRemoteSpreadsheet_LegacyPutRequest — Deprecated PUT route for SearchContentInRemoteSpreadsheet. This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version.
 class SearchContentInRemoteSpreadsheet_LegacyPutRequest : RequestOption {
     [string]$Name
     [string]$SearchText

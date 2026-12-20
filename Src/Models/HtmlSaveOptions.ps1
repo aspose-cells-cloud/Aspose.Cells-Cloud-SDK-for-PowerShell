@@ -1,4 +1,4 @@
-# HtmlSaveOptions
+# HtmlSaveOptions — Represents options of saving .html file.
 class HtmlSaveOptions : SaveOptions {
     [Nullable[bool]]$ExportPageHeaders
     [Nullable[bool]]$ExportPageFooters

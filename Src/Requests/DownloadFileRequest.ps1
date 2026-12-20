@@ -1,4 +1,4 @@
-# DownloadFileRequest
+# DownloadFileRequest — Download file
 class DownloadFileRequest : RequestOption {
     [string]$Path
 

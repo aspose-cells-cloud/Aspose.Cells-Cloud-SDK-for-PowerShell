@@ -1,4 +1,4 @@
-# Range
+# Range — Encapsulates the object that represents a range of cells within a spreadsheet.
 class Range {
     [Nullable[int32]]$ColumnCount
     [Nullable[double]]$ColumnWidth

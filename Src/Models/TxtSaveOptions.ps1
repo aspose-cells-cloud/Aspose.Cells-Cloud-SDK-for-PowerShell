@@ -1,4 +1,4 @@
-# TxtSaveOptions
+# TxtSaveOptions — Represents the options of saving .txt file.
 class TxtSaveOptions : SaveOptions {
     [string]$QuoteType
     [string]$Separator

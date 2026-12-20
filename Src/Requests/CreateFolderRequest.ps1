@@ -1,4 +1,4 @@
-# CreateFolderRequest
+# CreateFolderRequest — Create the folder
 class CreateFolderRequest : RequestOption {
     [string]$Path
 

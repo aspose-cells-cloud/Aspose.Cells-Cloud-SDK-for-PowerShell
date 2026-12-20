@@ -1,4 +1,4 @@
-# GetFileVersionsRequest
+# GetFileVersionsRequest — Get file versions
 class GetFileVersionsRequest : RequestOption {
     [string]$Path
 
